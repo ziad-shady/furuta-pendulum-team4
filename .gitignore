@@ -1,0 +1,13 @@
+slprj/
+*_ert_rtw/
+*.slxc
+*.asv
+*.autosave
+*.bin
+*.elf
+*.mex*
+Recovery/
+Backups/
+__pycache__/
+*.docx
+*.pdf
